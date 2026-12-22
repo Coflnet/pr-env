@@ -1,5 +1,5 @@
 # Build the manager binary
-FROM registry.suse.com/bci/golang:1.23 as builder
+FROM registry.suse.com/bci/golang:1.24 as builder
 ARG TARGETOS
 ARG TARGETARCH
 
